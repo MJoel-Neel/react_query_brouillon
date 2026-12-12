@@ -12,7 +12,7 @@ const ArticleItem: React.FC<ArticleItemProps> = ({ article }) => {
   const [isEditing, setIsEditing] = useState(false);
   const [editedTitle, setEditedTitle] = useState(article.title);
   
-  const queryClient = useQueryClient();
+  useQueryClient();
   const updateMutation = useUpdateArticle();
   
   // 📌 MUTATION INLINE : modification du titre par double-clic

@@ -16,7 +16,7 @@ const ArticleListPage: React.FC = () => {
   const [debouncedSearch, setDebouncedSearch] = useState('');
   
   // 📌 Utilisation du hook useArticles qui gère le cache React Query
-  const { data, isLoading, isFetching, articles, totalPages, totalArticles } = useArticles(
+  const { isLoading, isFetching, articles, totalPages, totalArticles } = useArticles(
     currentPage,
     statusFilter,
     debouncedSearch
