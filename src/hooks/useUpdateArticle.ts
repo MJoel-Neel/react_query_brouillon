@@ -1,6 +1,6 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { updateArticle, type Article } from "../api/articles";
-import { useToast } from "../components/Toast";
+import { useToast } from "../components/ToastContext";
 
 export function useUpdateArticle() {
   const queryClient = useQueryClient();
